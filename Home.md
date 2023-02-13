@@ -10,8 +10,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 2. Euismod in pellentesque massa placerat duis ultricies lacus.
 3. Amet est placerat in egestas erat.
 
-|Information Type|Description|
+|Column 1 Title|Column 2 Title|
 ---|---
-|Concept|Use it to provide conceptual information, answering the question "What is this?"|
-|Task|Use it to provide instructional information, answering the question "How to do this?"|
-|Reference| Use it to provide additional information, such as a table with reference values, or additional information.|
+|Row 1|Scelerisque varius morbi enim nunc faucibus a pellentesque. Ultrices in iaculis nunc sed augue lacus viverra vitae.|
+|Row 2|At tempor commodo ullamcorper a lacus. Eu sem integer vitae justo eget.|
+|Row 3|Orci nulla pellentesque dignissim enim sit amet. Placerat in egestas erat imperdiet sed euismod nisi.|
