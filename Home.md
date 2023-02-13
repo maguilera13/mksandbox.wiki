@@ -3,7 +3,7 @@
 ## Table of Contents
 1. [Purpose](#Purpose)
 2. [Procedure](#Procedure)
-3. [Contact](#Email-me!)
+3. [Contact](#Email-me)
 
 
 ## Purpose
