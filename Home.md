@@ -16,13 +16,20 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 2. Euismod in pellentesque massa placerat duis ultricies lacus.
 3. Amet est placerat in egestas erat.
 
-![placeholder](https://github.com/maguilera13/mksandbox/blob/eda540f0eacfeade908cb26baa7a188e7391260d/image%20placeholder.jpg)
+<a href=" enter URL here "><img src="https://github.com/maguilera13/mksandbox/blob/eda540f0eacfeade908cb26baa7a188e7391260d/image%20placeholder.jpg" width="400" ></a>
 
 |Column 1|Column 2|
 ---|---
 |Row 1|Scelerisque varius morbi enim nunc faucibus a pellentesque. Ultrices in iaculis nunc sed augue lacus viverra vitae.|
 |Row 2|At tempor commodo ullamcorper a lacus. Eu sem integer vitae justo eget.|
 |Row 3|Orci nulla pellentesque dignissim enim sit amet. Placerat in egestas erat imperdiet sed euismod nisi.|
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Y83zrODz-lk">
+         <img src="https://img.youtube.com/vi/Y83zrODz-lk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 
 ## [Email me!](makenna.akins@gmail.com)
 
