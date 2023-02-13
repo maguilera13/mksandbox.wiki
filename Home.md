@@ -10,8 +10,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 2. Euismod in pellentesque massa placerat duis ultricies lacus.
 3. Amet est placerat in egestas erat.
 
-|Column 1 Title|Column 2 Title|
+![placeholder](https://github.com/maguilera13/mksandbox/blob/eda540f0eacfeade908cb26baa7a188e7391260d/image%20placeholder.jpg)
+
+|Column 1|Column 2|
 ---|---
 |Row 1|Scelerisque varius morbi enim nunc faucibus a pellentesque. Ultrices in iaculis nunc sed augue lacus viverra vitae.|
 |Row 2|At tempor commodo ullamcorper a lacus. Eu sem integer vitae justo eget.|
 |Row 3|Orci nulla pellentesque dignissim enim sit amet. Placerat in egestas erat imperdiet sed euismod nisi.|
+
+[Email me!](makenna.akins@gmail.com)
+
+
